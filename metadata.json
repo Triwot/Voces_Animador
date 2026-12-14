@@ -1,0 +1,6 @@
+{
+  "name": "ArquiVoice Studio - Audios Virales para Mascota",
+  "description": "Generador profesional de audios divertidos y dinámicos con efectos de sonido (SFX) en formato WAV para la mascota en redes sociales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
